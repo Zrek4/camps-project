@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Каталог — Лагеря Гродненщины</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap&subset=cyrillic"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="top">
+          <a class="logo" href="index.html"
+            ><i
+              ><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff">
+                <path d="M12 2 5 12h4l-4 6h14l-4-6h4z" />
+                <rect x="11" y="18" width="2" height="4" /></svg
+            ></i>
+            <div>
+              <b>Лагеря Гродненщины</b
+              ><small>Навигатор детских лагерей области</small>
+            </div></a
+          >
+          <div class="acts">
+            <button class="btn">Войти</button
+            ><button class="btn s">Зарегистрироваться</button>
+          </div>
+          <div class="burger">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#2F5D1A"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </div>
+        </div>
+        <nav>
+          <a href="index.html" class="on">Каталог</a
+          ><a href="profile.html">Профиль</a
+          ><a href="index.html#faq">Часто задаваемые вопросы</a>
+        </nav>
+      </div>
+      <div class="mnav" id="mnav">
+        <a href="index.html">Каталог</a><a href="profile.html">Профиль</a
+        ><a href="index.html#faq">Часто задаваемые вопросы</a
+        ><button class="btn">Войти</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="hero">
+        <h1>Найдите лагерь, который понравится вашему ребёнку</h1>
+        <p>
+          Реальные отзывы родителей, актуальные смены и цены — всё в одном
+          месте.
+        </p>
+        <button class="btn s">Смотреть каталог</button>
+      </div>
+      <div class="bar">
+        <input id="q" placeholder="Поиск по названию лагеря…" /><button
+          class="btn"
+          id="fbtn"
+        >
+          Фильтры ▾</button
+        ><span class="cnt" id="cnt">Найдено: 24 лагеря</span>
+      </div>
+      <div class="grid" id="grid">
+        <div
+          class="card"
+          data-name="Зорька"
+          data-price="620"
+          data-rating="4.4"
+          data-age="11–14"
+          data-dur="21"
+          data-free="1"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Зорька»</h3>
+            <div class="meta">Гродненский р-н · 14 км от города</div>
+            <div class="st">★★★★<s>★</s><em>4.4 · 28 отзывов</em></div>
+            <div class="cf">
+              <b>от 620 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Купалинка"
+          data-price="740"
+          data-rating="4.8"
+          data-age="6–10"
+          data-dur="21"
+          data-free="1"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Купалинка»</h3>
+            <div class="meta">Лидский р-н · 45 км от Гродно</div>
+            <div class="st">★★★★★<s></s><em>4.8 · 47 отзывов</em></div>
+            <div class="cf">
+              <b>от 740 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Сузорье"
+          data-price="550"
+          data-rating="4.1"
+          data-age="11–14"
+          data-dur="14"
+          data-free="0"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Сузорье»</h3>
+            <div class="meta">Щучинский р-н · 68 км от Гродно</div>
+            <div class="st">★★★★<s>★</s><em>4.1 · 19 отзывов</em></div>
+            <div class="cf">
+              <b>от 550 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Берёзка"
+          data-price="480"
+          data-rating="3.7"
+          data-age="15–17"
+          data-dur="14"
+          data-free="1"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Берёзка»</h3>
+            <div class="meta">Волковысский р-н · 90 км от Гродно</div>
+            <div class="st">★★★★<s>★</s><em>3.7 · 12 отзывов</em></div>
+            <div class="cf">
+              <b>от 480 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Юность"
+          data-price="690"
+          data-rating="4.6"
+          data-age="6–10"
+          data-dur="21"
+          data-free="1"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Юность»</h3>
+            <div class="meta">Гродненский р-н · 22 км от города</div>
+            <div class="st">★★★★★<s></s><em>4.6 · 33 отзывов</em></div>
+            <div class="cf">
+              <b>от 690 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Звёздочка"
+          data-price="810"
+          data-rating="4.9"
+          data-age="11–14"
+          data-dur="21"
+          data-free="0"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Звёздочка»</h3>
+            <div class="meta">Мостовский р-н · 80 км от Гродно</div>
+            <div class="st">★★★★★<s></s><em>4.9 · 55 отзывов</em></div>
+            <div class="cf">
+              <b>от 810 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Лесная сказка"
+          data-price="590"
+          data-rating="4.3"
+          data-age="6–10"
+          data-dur="14"
+          data-free="1"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Лесная сказка»</h3>
+            <div class="meta">Кореличский р-н · 120 км от Гродно</div>
+            <div class="st">★★★★<s>★</s><em>4.3 · 21 отзывов</em></div>
+            <div class="cf">
+              <b>от 590 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Сосновый бор"
+          data-price="650"
+          data-rating="4.5"
+          data-age="15–17"
+          data-dur="21"
+          data-free="1"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Сосновый бор»</h3>
+            <div class="meta">Свислочский р-н · 100 км от Гродно</div>
+            <div class="st">★★★★<s>★</s><em>4.5 · 16 отзывов</em></div>
+            <div class="cf">
+              <b>от 650 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card"
+          data-name="Радуга"
+          data-price="570"
+          data-rating="4.2"
+          data-age="11–14"
+          data-dur="7"
+          data-free="0"
+        >
+          <div class="ph">
+            <button class="fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="cb">
+            <h3>«Радуга»</h3>
+            <div class="meta">Островецкий р-н · 130 км от Гродно</div>
+            <div class="st">★★★★<s>★</s><em>4.2 · 14 отзывов</em></div>
+            <div class="cf">
+              <b>от 570 BYN</b><button class="btn s">Подробнее</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pg" id="pg">
+        <span>‹</span><span class="on">1</span><span>2</span><span>3</span
+        ><span>…</span><span>8</span><span>›</span>
+      </div>
+      <section>
+        <h2>Интерактивная карта Гродненской области</h2>
+        <p class="sub">Выбирайте лагерь по расположению</p>
+        <div class="map">
+          <script
+            type="text/javascript"
+            charset="utf-8"
+            async
+            src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aaee8c180cf349a88089d8efbb688c657d04a223256fa5be15ffd6040b1c02eb3&amp;width=1210&amp;height=400&amp;lang=ru_RU&amp;scroll=true"
+          ></script>
+        </div>
+      </section>
+      <section>
+        <h2>Льготы на путёвки</h2>
+        <p class="sub">Кратко о том, как получить льготную путёвку</p>
+        <div class="qa">
+          <div class="q">
+            <h4>Кто может получить льготную путёвку?</h4>
+            <p>
+              Право на бесплатные и льготные путёвки определяется
+              законодательством. Подробности уточняйте в управлении образования
+              по месту жительства.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Куда обращаться за путёвкой?</h4>
+            <p>
+              Заявление подаётся в учреждение образования или по месту работы
+              родителей — в зависимости от вида льготы.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Какие документы понадобятся?</h4>
+            <p>
+              Обычно нужны паспорт родителя, свидетельство о рождении ребёнка и
+              справка, подтверждающая право на льготу.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Можно ли оплатить путёвку частично?</h4>
+            <p>
+              Для ряда категорий предусмотрена частичная оплата. Размер доплаты
+              сообщает организация, выдающая путёвку.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Как узнать о свободных местах?</h4>
+            <p>
+              Отметьте в фильтрах «Остались места» или уточните у администрации
+              лагеря по телефону.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Когда начинается приём заявлений?</h4>
+            <p>
+              Как правило, заранее — весной. Точные сроки публикуют управления
+              образования.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <p class="sub">Ответы на самые частые вопросы родителей</p>
+        <div class="qa">
+          <div class="q">
+            <h4>Как записать ребёнка в лагерь?</h4>
+            <p>
+              Свяжитесь с администрацией лагеря по телефону или e-mail со
+              страницы лагеря — бронирование проходит через сам лагерь.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Как оставить отзыв?</h4>
+            <p>
+              Зарегистрируйтесь и войдите в аккаунт — на странице лагеря
+              появится кнопка «Оставить отзыв». Отзыв публикуется после
+              модерации.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Можно ли доверять рейтингу?</h4>
+            <p>
+              Рейтинг складывается из оценок зарегистрированных пользователей,
+              все отзывы проходят проверку.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Как добавить лагерь в избранное?</h4>
+            <p>
+              Нажмите значок ♡ на карточке лагеря. Для этого нужно войти в
+              личный кабинет.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Информация на сайте актуальна?</h4>
+            <p>
+              Мы обновляем данные регулярно, но цены и даты смен лучше уточнять
+              у администрации лагеря.
+            </p>
+          </div>
+          <div class="q">
+            <h4>Как сообщить об ошибке?</h4>
+            <p>
+              Напишите нам через форму на странице «Контакты» — мы проверим и
+              исправим данные.
+            </p>
+          </div>
+        </div>
+        <div class="ask">
+          <p>Не нашли ответ на свой вопрос?</p>
+          <button class="btn s">Написать нам</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div><b>Лагеря Гродненщины</b>Навигатор детских лагерей области</div>
+        <div>
+          <a href="#">О проекте</a> · <a href="#">Контакты</a> ·
+          <a href="#">Политика конфиденциальности</a>
+        </div>
+        <div>© 2026 Лагеря Гродненской области</div>
+      </div>
+    </footer>
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="mbox" role="dialog" aria-label="Фильтры">
+        <button class="mx" id="mclose" aria-label="Закрыть">×</button>
+        <h3 class="mt">Фильтры</h3>
+        <div class="fg">
+          <label class="cap" for="fp">Цена</label
+          ><select id="fp">
+            <option value="">Любая цена</option>
+            <option value="asc">Сначала дешевле</option>
+            <option value="desc">Сначала дороже</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label class="cap" for="fr">Рейтинг</label
+          ><select id="fr">
+            <option value="">Любой рейтинг</option>
+            <option value="desc">Сначала выше</option>
+            <option value="asc">Сначала ниже</option>
+          </select>
+        </div>
+        <hr />
+        <div class="fg">
+          <label class="cap" for="fa">Возрастная группа</label
+          ><select id="fa">
+            <option value="">Любой возраст</option>
+            <option value="6–10">6–10 лет</option>
+            <option value="11–14">11–14 лет</option>
+            <option value="15–17">15–17 лет</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label class="cap" for="fd">Длительность смены</label
+          ><select id="fd">
+            <option value="">Любая длительность</option>
+            <option value="7">7 дней</option>
+            <option value="14">14 дней</option>
+            <option value="21">21 день</option>
+          </select>
+        </div>
+        <hr />
+        <div class="fg">
+          <span class="cap">Наличие мест</span
+          ><label class="crow"
+            ><input type="checkbox" id="fs" /> Остались места
+            <em>Только доступные</em></label
+          >
+        </div>
+        <div class="mact">
+          <button class="btn s" id="fapply">Применить фильтры</button
+          ><button class="btn" id="freset">Сбросить</button>
+        </div>
+      </div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <script src="camps.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Профиль — Лагеря Гродненщины</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap&subset=cyrillic"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="top">
+          <a class="logo" href="index.html"
+            ><i
+              ><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff">
+                <path d="M12 2 5 12h4l-4 6h14l-4-6h4z" />
+                <rect x="11" y="18" width="2" height="4" /></svg
+            ></i>
+            <div>
+              <b>Лагеря Гродненщины</b
+              ><small>Навигатор детских лагерей области</small>
+            </div></a
+          >
+          <div class="acts">
+            <span class="cnt" style="align-self: center">ivan_ivanov</span
+            ><button class="btn">Выйти</button>
+          </div>
+          <div class="burger">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#2F5D1A"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </div>
+        </div>
+        <nav>
+          <a href="index.html">Каталог</a
+          ><a href="profile.html" class="on">Профиль</a
+          ><a href="index.html#faq">Часто задаваемые вопросы</a>
+        </nav>
+      </div>
+      <div class="mnav" id="mnav">
+        <a href="index.html">Каталог</a><a href="profile.html">Профиль</a
+        ><a href="index.html#faq">Часто задаваемые вопросы</a
+        ><button class="btn">Войти</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="prof">
+        <aside class="side">
+          <div class="ava">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="#4C8C2B">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7z" />
+            </svg>
+          </div>
+          <div class="uname">
+            ivan_ivanov<small>В системе с марта 2026</small>
+          </div>
+          <a class="on" data-tab="fav">♡ Избранное</a
+          ><a data-tab="rev">✎ Мои отзывы</a>
+        </aside>
+        <div class="pmain">
+          <div id="tab-fav">
+            <div class="ph2">
+              <h2>Избранные лагеря</h2>
+              <a class="btn" href="index.html">Смотреть все</a>
+            </div>
+            <div class="favs" id="favs">
+              <div class="fc" data-name="Купалинка">
+                <div class="th"></div>
+                <div class="in">
+                  <h4>«Купалинка»</h4>
+                  <small>Добавлено 12 апр. 2026</small>
+                  <div class="st">★★★★★<s></s><em>4.8</em></div>
+                  <div class="row">
+                    <a class="btn" href="index.html">Открыть</a
+                    ><button class="rm">× убрать</button>
+                  </div>
+                </div>
+              </div>
+              <div class="fc" data-name="Зорька">
+                <div class="th"></div>
+                <div class="in">
+                  <h4>«Зорька»</h4>
+                  <small>Добавлено 14 апр. 2026</small>
+                  <div class="st">★★★★<s>★</s><em>4.4</em></div>
+                  <div class="row">
+                    <a class="btn" href="index.html">Открыть</a
+                    ><button class="rm">× убрать</button>
+                  </div>
+                </div>
+              </div>
+              <div class="fc" data-name="Звёздочка">
+                <div class="th"></div>
+                <div class="in">
+                  <h4>«Звёздочка»</h4>
+                  <small>Добавлено 15 апр. 2026</small>
+                  <div class="st">★★★★★<s></s><em>4.9</em></div>
+                  <div class="row">
+                    <a class="btn" href="index.html">Открыть</a
+                    ><button class="rm">× убрать</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="tab-rev">
+            <div class="ph2"><h2>Мои отзывы</h2></div>
+            <div class="rv">
+              <h4>«Купалинка»</h4>
+              <div class="st">★★★★★<s></s></div>
+              <p>
+                Отличный лагерь! Дочь была в восторге — особенно понравились
+                творческие мастерские и вечерние мероприятия. Питание хорошее,
+                воспитатели внимательные.
+              </p>
+              <small>Опубликовано: 25 авг. 2026</small
+              ><span class="tag w">На модерации</span>
+            </div>
+            <div class="rv">
+              <h4>«Зорька»</h4>
+              <div class="st">★★★★<s>★</s></div>
+              <p>
+                Хороший лагерь. Спортивная программа разнообразная, но
+                территория немного устаревшая. В целом остались довольны.
+              </p>
+              <small>Опубликовано: 12 июл. 2026</small
+              ><span class="tag">Опубликован</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div><b>Лагеря Гродненщины</b>Навигатор детских лагерей области</div>
+        <div>
+          <a href="#">О проекте</a> · <a href="#">Контакты</a> ·
+          <a href="#">Политика конфиденциальности</a>
+        </div>
+        <div>© 2026 Лагеря Гродненской области</div>
+      </div>
+    </footer>
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

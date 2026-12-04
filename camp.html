@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Лагерь — Лагеря Гродненщины</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap&subset=cyrillic"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="top">
+          <a class="logo" href="index.html"
+            ><i
+              ><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff">
+                <path d="M12 2 5 12h4l-4 6h14l-4-6h4z" />
+                <rect x="11" y="18" width="2" height="4" /></svg
+            ></i>
+            <div>
+              <b>Лагеря Гродненщины</b
+              ><small>Навигатор детских лагерей области</small>
+            </div></a
+          >
+          <div class="acts">
+            <button class="btn">Войти</button
+            ><button class="btn s">Зарегистрироваться</button>
+          </div>
+          <div class="burger">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#2F5D1A"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </div>
+        </div>
+        <nav>
+          <a href="index.html" class="on">Каталог</a
+          ><a href="profile.html">Профиль</a
+          ><a href="index.html#faq">Часто задаваемые вопросы</a>
+        </nav>
+      </div>
+      <div class="mnav" id="mnav">
+        <a href="index.html">Каталог</a><a href="profile.html">Профиль</a
+        ><a href="index.html#faq">Часто задаваемые вопросы</a
+        ><button class="btn">Войти</button>
+      </div>
+    </header>
+
+    <main class="wrap" id="camp"></main>
+
+    <footer>
+      <div class="wrap">
+        <div><b>Лагеря Гродненщины</b>Навигатор детских лагерей области</div>
+        <div>
+          <a href="#">О проекте</a> · <a href="#">Контакты</a> ·
+          <a href="#">Политика конфиденциальности</a>
+        </div>
+        <div>© 2026 Лагеря Гродненской области</div>
+      </div>
+    </footer>
+    <div class="toast" id="toast"></div>
+    <script src="camps.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
